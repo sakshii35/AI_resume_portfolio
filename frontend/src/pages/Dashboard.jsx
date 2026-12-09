@@ -1,19 +1,10 @@
 import { useState } from "react";
-
 import {
   FileText,
-  MessageCircle,
-  Target,
-  History,
-  ArrowRight,
   Sparkles,
   User,
   GraduationCap,
-  CheckCircle,
   Upload,
-  Trash2,
-  FileUp,
-  Send,
   Mail,
   Phone,
 } from "lucide-react";
@@ -125,28 +116,6 @@ function Dashboard({ onCandidateUploaded, candidateProfile, candidateId }) {
   };
 
   // Dashboard feature cards
-  const features = [
-    {
-      title: "Resume Profile",
-      description: "Upload and manage your resume and personal details.",
-      icon: FileText,
-    },
-    {
-      title: "AI Assistant",
-      description: "Chat with an AI that understands your resume and projects.",
-      icon: MessageCircle,
-    },
-    {
-      title: "JD Matching",
-      description: "Check how well your profile matches a job description.",
-      icon: Target,
-    },
-    {
-      title: "Chat History",
-      description: "View and continue your previous conversations.",
-      icon: History,
-    },
-  ];
 
   const skills = ["Java", "Python", "React", "SQL", "MongoDB"];
 
@@ -299,73 +268,6 @@ function Dashboard({ onCandidateUploaded, candidateProfile, candidateId }) {
           Skills extracted from your uploaded resume.
         </p>
       </div>
-
-      {/* Explore Features */}
-      <section>
-        <h2 className="text-xl font-bold text-gray-800 mb-5">
-          Explore Features
-        </h2>
-
-        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-5">
-          {features.map((feature) => {
-            const Icon = feature.icon;
-
-            return (
-              <div
-                key={feature.title}
-                className="bg-white border border-gray-100 rounded-2xl p-6 shadow-sm hover:shadow-md transition"
-              >
-                <div className="w-12 h-12 bg-green-100 text-green-700 rounded-xl flex items-center justify-center mb-4">
-                  <Icon size={25} />
-                </div>
-
-                <h3 className="text-lg font-semibold text-gray-800">
-                  {feature.title}
-                </h3>
-
-                <p className="text-sm text-gray-500 mt-2 leading-6">
-                  {feature.description}
-                </p>
-
-                <div className="flex items-center gap-2 text-green-700 font-medium text-sm mt-5">
-                  Explore
-                  <ArrowRight size={17} />
-                </div>
-              </div>
-            );
-          })}
-        </div>
-      </section>
-
-      {/* Profile Completion */}
-      <section className="bg-white rounded-2xl border border-gray-100 shadow-sm p-6">
-        <h2 className="text-xl font-bold text-gray-800 mb-5">
-          Profile Completion
-        </h2>
-
-        <div className="flex justify-between text-sm mb-2">
-          <span className="text-gray-600">Profile progress</span>
-          <span className="text-green-700 font-semibold">80%</span>
-        </div>
-
-        <div className="w-full h-3 bg-gray-100 rounded-full overflow-hidden">
-          <div className="h-full w-4/5 bg-green-600 rounded-full"></div>
-        </div>
-
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mt-6">
-          {["Resume Uploaded", "Profile Created", "Skills Extracted"].map(
-            (item) => (
-              <div
-                key={item}
-                className="flex items-center gap-2 text-sm text-gray-600"
-              >
-                <CheckCircle size={18} className="text-green-600" />
-                {item}
-              </div>
-            ),
-          )}
-        </div>
-      </section>
     </div>
   );
 }
