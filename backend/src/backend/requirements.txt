@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-multipart
+groq
+python-dotenv
+pydantic
+pypdf
+python-docx
+pwdlib[argon2]
+PyJWT

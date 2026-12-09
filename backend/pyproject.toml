@@ -1,0 +1,26 @@
+[project]
+name = "backend"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Sakshi", email = "sakshiimonga888@gmail.com" }
+]
+requires-python = ">=3.14.5"
+dependencies = [
+    "fastapi>=0.165.2",
+    "pwdlib[argon2]>=0.4.2",
+    "pyjwt>=2.15.1",
+    "pymongo>=4.20.2",
+    "pypdf>=7.3.0",
+    "python-docx>=1.2.0",
+    "python-multipart>=0.0.34",
+    "uvicorn>=0.56.0",
+]
+
+[project.scripts]
+backend = "backend:main"
+
+[build-system]
+requires = ["uv_build>=0.12.23,<0.13.0"]
+build-backend = "uv_build"
